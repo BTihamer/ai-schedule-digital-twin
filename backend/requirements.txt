@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+pymoo>=0.6.0
+numpy
+pytest
